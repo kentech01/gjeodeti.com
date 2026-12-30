@@ -89,7 +89,7 @@ export default function Hero() {
               className="border-secondary-light text-black hover:bg-secondary-light px-8 py-3"
               asChild
             >
-              <a href="tel:+38344123456">
+              <a href="tel:+38349298111">
                 <Phone className="w-4 h-4 mr-2" />
                 Kontakto tani
               </a>

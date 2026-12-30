@@ -9,5 +9,5 @@ export const NAV_ITEMS: NavItem[] = [
 
 export const CONTACT = {
   phoneDisplay: "+383 49 298 111",
-  phoneHref: "+38344123456",
+  phoneHref: "+38349298111",
 };
